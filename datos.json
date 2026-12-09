@@ -1,0 +1,16 @@
+{
+    "nombre": "Vórtice",
+    "num_empleados": 4,
+    "convenios": {
+        "fecha_inicio": "2027-01-18",
+        "fecha_fin": "2027-04-18",
+        "alumnos": {
+            "nombre": "Alejandro",
+            "apellidos": "Galipienso Gomez",
+            "fecha_nac": "2007-03-13",
+            "email": "agalgom1303@g.educaand.es",
+            "nota_final": 8
+        },
+        "num_horas": 350
+    }
+}
